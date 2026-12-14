@@ -41,4 +41,4 @@ int main()
 	else {
 		printf("sum");
 	}return 0;
-}
+//измен1
